@@ -64,13 +64,6 @@ My next step is bringing language models into enterprise workflows with the same
 | AI agents | Agent workflows and Model Context Protocol (MCP) |
 | Production engineering | Testing, evaluation, observability and cloud deployment |
 
-## GitHub activity
-
-<div align="center">
-  <img alt="GitHub activity statistics" height="155" src="https://github-readme-stats-eight-theta.vercel.app/api?username=WanderleyB&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" />
-  <img alt="Repository language distribution" height="155" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=WanderleyB&theme=transparent&hide_border=true&layout=compact&langs_count=6" />
-</div>
-
 ---
 
 <div align="center">
