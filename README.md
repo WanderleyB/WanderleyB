@@ -2,7 +2,9 @@
 
 # Hi, I'm Wanderley
 
-**Backend Python Developer** — building internal enterprise systems, integrations & automation
+**Mid-level Back-end Developer | Applied AI Engineering Focus**
+
+Building enterprise software, intelligent automation and AI-powered applications.
 
 <p align="center">
     <a href="https://linkedin.com/in/wanderley-bigosinski">
@@ -25,7 +27,14 @@
 
 ---
 
-I design, build and maintain internal software systems that connect ERP, HR, and production data across departments — from unified web portals to automated data pipelines and BI reporting. My work sits at the intersection of **backend engineering**, **systems integration**, and **process automation**.
+I design, build and maintain internal software systems that connect ERP, HR, and production data across departments — from unified web portals to automated data pipelines and BI reporting. My work sits at the intersection of **backend engineering**, **systems integration**, and **process automation**. I use AI-assisted development tools and am strengthening my software engineering foundations while specializing in applied AI.
+
+## AI Engineering Focus
+
+- **Current work:** AI-assisted software development, enterprise integrations and workflow automation.
+- **Learning:** LLM APIs, structured outputs, tool calling, RAG, AI agents and Model Context Protocol (MCP).
+- **Engineering priorities:** reliable APIs, automated testing, security, observability and cloud deployment.
+- **Goal:** build reliable AI-powered solutions that solve real business problems.
 
 ## Featured Project — Portal MBS
 
@@ -51,7 +60,7 @@ A unified internal portal built at **Mobensani**, consolidating over a dozen pre
 
 ## Tech Stack & Currently Learning
 
-**Working with daily:**
+**Professional tools and technologies:**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
@@ -63,12 +72,30 @@ A unified internal portal built at **Mobensani**, consolidating over a dozen pre
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat&logo=amazonaws&logoColor=white)
 
-**Currently studying (Back-End Python track — Alura):**
+**AI-assisted development:**
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=anthropic&logoColor=white)
+
+**Currently learning — software engineering and applied AI:**
+
+![LLMs](https://img.shields.io/badge/LLMs-555555?style=flat)
+![RAG](https://img.shields.io/badge/RAG-555555?style=flat)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-555555?style=flat)
+![MCP](https://img.shields.io/badge/MCP-555555?style=flat)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-555555?style=flat)
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
+
+## Learning & Portfolio Roadmap
+
+- [ ] Python fundamentals, debugging and automated testing
+- [ ] Back-end engineering with FastAPI and PostgreSQL
+- [ ] LLM-powered applications and document retrieval (RAG)
+- [ ] AI agents with tool calling and MCP
+- [ ] Cloud deployment, AI evaluation and observability
 
 ## GitHub Stats
 
